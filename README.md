@@ -33,20 +33,22 @@ This GitHub profile brings together my applied AI/ML projects, educational proto
 
 ## Project catalog
 
-Public repositories in chronological order of their original creation on GitHub. Numbers are stable: updates to existing repositories do not change their position.
+Repositories are numbered by their original GitHub creation date (oldest = 01) and displayed newest first. Numbers remain stable when repositories are updated. Private repositories are listed for reference; their contents are accessible only to authorized users.
 
-| No. | Created | Project | Purpose | Key technologies |
-| ---: | :--- | :--- | :--- | :--- |
-| 01 | 2026-03-07 | [Face Recognition API](https://github.com/YuriK-ml/face-recognition-api) | Client-server face recognition prototype | Python, FastAPI, Docker, OpenCV, YOLOFace |
-| 02 | 2026-03-07 | [Driver Drowsiness Detection](https://github.com/YuriK-ml/DriverDrowsinessDetection) | Computer vision system for detecting driver drowsiness | Python, TensorFlow/Keras, MobileNetV2, OpenCV |
-| 03 | 2026-03-09 | [Telegram AI Bot](https://github.com/YuriK-ml/telegram-ai-bot) | Multimodal image analysis bot with object and face detection and other vision capabilities | Python, Telegram Bot API, computer vision |
-| 04 | 2026-05-16 | [Multi-Agent AI Diagnostics](https://github.com/YuriK-ml/multi-agent-ai-diagnostics) | User diagnostics, guided recommendations and multi-agent AI workflows | Python, FastAPI, OpenAI API, LLM orchestration |
-| 05 | 2026-06-08 | [AI Football News Bot](https://github.com/YuriK-ml/ai-football-news-bot) | Automated football news aggregation and Telegram publishing | n8n, OpenAI, RSS, Telegram |
-| 06 | 2026-06-14 | [AI News Platform](https://github.com/YuriK-ml/ai-news-platform) | RSS ingestion, AI editorial processing and automated publishing | Python, OpenAI API, SQLite, RSS, Telegram |
-| 07 | 2026-07-15 | [Anna English AI](https://github.com/YuriK-ml/anna-english-site) | English teacher's website with online testing and AI learning tools | PHP, JavaScript, HTML/CSS, OpenAI API |
-| 08 | 2026-11-14 | [AI Project Control Agent](https://github.com/YuriK-ml/ai-project-control-agent) | Intelligent project control layer over existing PMIS; working tool-using agent MVP | Python, OpenAI Responses API, Streamlit, ChromaDB, RAG |
-| 09 | 2026-11-19 | [Anna English Competitor Monitor](https://github.com/YuriK-ml/anna-english-competitor-monitor) | Website, text and image analysis for competitor monitoring | Python, FastAPI, Selenium, OpenAI Vision, PyQt6 |
-| 10 | 2026-11-21 | [AI Project Manager Assistant](https://github.com/YuriK-ml/ai-project-manager-assistant) | Multimodal Telegram assistant for IT project managers, using regulatory knowledge | Python, Telegram, OpenAI API, STT, Vision, RAG, ChromaDB |
+| No. | Created | Project | Purpose | Key technologies | Access |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 12 | 2026-11-21 | [AI Project Manager Assistant](https://github.com/YuriK-ml/ai-project-manager-assistant) | Multimodal Telegram assistant for IT project managers, using regulatory knowledge | Python, Telegram, OpenAI API, STT, Vision, RAG, ChromaDB | Public |
+| 11 | 2026-11-19 | [Anna English Competitor Monitor](https://github.com/YuriK-ml/anna-english-competitor-monitor) | Website, text and image analysis for competitor monitoring | Python, FastAPI, Selenium, OpenAI Vision, PyQt6 | Public |
+| 10 | 2026-11-14 | [AI Project Control Agent](https://github.com/YuriK-ml/ai-project-control-agent) | Intelligent project control layer over existing PMIS; working tool-using agent MVP | Python, OpenAI Responses API, Streamlit, ChromaDB, RAG | Public |
+| 09 | 2026-11-01 | [Yuri & Daughters AI Chef](https://github.com/YuriK-ml/yuri-and-daughters-ai-chef) | AI cooking assistant with recipes, cooking tips and English vocabulary practice | Google Gemini | Private |
+| 08 | 2026-11-01 | [Anna AI Program Selector](https://github.com/YuriK-ml/anna-ai-program-selector) | AI-powered English learning program recommendations | Google AI Studio, Gemini | Private |
+| 07 | 2026-07-15 | [Anna English AI](https://github.com/YuriK-ml/anna-english-site) | English teacher's website with online testing and AI learning tools | PHP, JavaScript, HTML/CSS, OpenAI API | Public |
+| 06 | 2026-06-14 | [AI News Platform](https://github.com/YuriK-ml/ai-news-platform) | RSS ingestion, AI editorial processing and automated publishing | Python, OpenAI API, SQLite, RSS, Telegram | Public |
+| 05 | 2026-06-08 | [AI Football News Bot](https://github.com/YuriK-ml/ai-football-news-bot) | Automated football news aggregation and Telegram publishing | n8n, OpenAI, RSS, Telegram | Public |
+| 04 | 2026-05-16 | [Multi-Agent AI Diagnostics](https://github.com/YuriK-ml/multi-agent-ai-diagnostics) | User diagnostics, guided recommendations and multi-agent AI workflows | Python, FastAPI, OpenAI API, LLM orchestration | Public |
+| 03 | 2026-03-09 | [Telegram AI Bot](https://github.com/YuriK-ml/telegram-ai-bot) | Multimodal image analysis bot with object and face detection and other vision capabilities | Python, Telegram Bot API, computer vision | Public |
+| 02 | 2026-03-07 | [Driver Drowsiness Detection](https://github.com/YuriK-ml/DriverDrowsinessDetection) | Computer vision system for detecting driver drowsiness | Python, TensorFlow/Keras, MobileNetV2, OpenCV | Public |
+| 01 | 2026-03-07 | [Face Recognition API](https://github.com/YuriK-ml/face-recognition-api) | Client-server face recognition prototype | Python, FastAPI, Docker, OpenCV, YOLOFace | Public |
 
 ## Additional research and prototypes
 
