@@ -37,6 +37,7 @@ Projects are numbered in portfolio order, broadly following their original GitHu
 
 | No. | Created | Project | Purpose | Key technologies | Access |
 | ---: | :--- | :--- | :--- | :--- | :--- |
+| 13 | 2026-12-10 | [RAG Assistant Toolkit](https://github.com/YuriK-ml/rag-assistant-toolkit) | Reusable RAG core for knowledge-based assistants, with document indexing, persistent vector search and response caching | Python, OpenAI API, ChromaDB, SQLite, RAGAS | Public |
 | 12 | 2026-11-21 | [AI Project Manager Assistant](https://github.com/YuriK-ml/ai-project-manager-assistant) | Multimodal Telegram assistant for IT project managers, using regulatory knowledge | Python, Telegram, OpenAI API, STT, Vision, RAG, ChromaDB | Public |
 | 11 | 2026-11-19 | [Anna English Competitor Monitor](https://github.com/YuriK-ml/anna-english-competitor-monitor) | Website, text and image analysis for competitor monitoring | Python, FastAPI, Selenium, OpenAI Vision, PyQt6 | Public |
 | 10 | 2026-11-14 | [AI Project Control Agent](https://github.com/YuriK-ml/ai-project-control-agent) | Intelligent project control layer over existing PMIS; working tool-using agent MVP | Python, OpenAI Responses API, Streamlit, ChromaDB, RAG | Public |
